@@ -1,0 +1,5 @@
+build/*
+vendored/*
+
+!build/.gitkeep
+!vendored/.gitkeep
